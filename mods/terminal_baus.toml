@@ -1,0 +1,34 @@
+id = "terminal_baus"
+kind = "native-mod"
+name = "Terminal de Baús"
+summary = "Link nearby chests to one terminal without cables, then search, store, take and craft from a panel you lay out yourself."
+description = """
+A terminal that joins your chests without cables. Click the Terminal with the Linker, then click each chest, barrel or shulker box within 5 blocks. The panel shows everything in them together: search, take, store and craft.
+
+- **Crafting** uses what is in the linked chests, and makes the missing steps (log, planks, sticks) by itself.
+- **What can I make** lists the recipes your chests can cover right now.
+- **Where is it** marks the chests that hold an item.
+- **The panel** moves and resizes. Show items as icons, a list or cards, in 7 sizes; put the crafting grid and the inventory on any side or hide them; choose from 6 colours. It remembers your layout.
+- **The handheld terminal** opens the panel from anywhere.
+
+Every item stays in your chests: the terminal stores nothing. All recipes use vanilla items. **The panel's text is in Portuguese for now.**
+
+**Multiplayer:** the server or host and every player need the mod.
+
+The chest network started from lavoide's Horizon port of [Tom's Simple Storage](https://github.com/tom5454/Toms-Storage) by tom5454, both under MIT; their copyright notices are kept in the file (LICENSE). The textures are original and no Minecraft code or assets are included."""
+authors = ["Victor Allbertho"]
+owners = ["VictorAllbertho"]
+owner_ids = [177015060]
+license = "MIT"
+source = "https://github.com/VictorAllbertho/terminal-baus"
+icon = "icons/terminal_baus.png"
+categories = ["storage", "technology"]
+tags = ["chests", "terminal", "crafting", "wireless"]
+
+[[versions]]
+version = "0.3.0"
+published = "2026-12-27"
+game = "26.4.1"
+file = "terminal_baus.hmod"
+sha256 = "d0624a6591cd10c9cf3fa0fc4d7428e863466bdbca5849554bdc7f43a9297328"
+changelog = "First registry release."
