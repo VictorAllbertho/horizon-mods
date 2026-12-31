@@ -33,7 +33,7 @@ Build vehicles part by part, raise giant machines block by block, wire them up a
 
 The book and all texts are in English and Portuguese.
 
-**Multiplayer:** the server or host and every player need the mod. Everything comes from items this mod adds, so nothing works on a server that has not installed it. If you run a server, note that the Sonar shows nearby ores through walls, the Holomap marks nearby creatures, and jetpacks let players fly in survival. It has only been played in single player so far.
+**Multiplayer:** the server or host and every player need the mod. Everything comes from items this mod adds, so nothing works on a server that has not installed it. If you run a server, note that the Sonar shows nearby ores through walls, the Holomap marks nearby creatures, and jetpacks let players fly in survival. Some servers do not allow features like these, and they can trigger anticheats, so check the server's rules before you use them. It has only been played in single player so far.
 
 `/teste oficina` (operators only) builds a showroom above you with every machine and vehicle running; `/teste limpa` removes it.
 
